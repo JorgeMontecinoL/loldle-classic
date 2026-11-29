@@ -45,7 +45,7 @@ en la tabla de abajo.
 |---|---|---:|---:|---:|
 | Matías Caamaño | 2026-11-28 | 10 | 20 | 0 |
 
-Resultado: las 20 etiquetas de la muestra declarada (7 «ok» y 13 «x» por campo amarillo, en 9 de los
+Resultado: las 20 etiquetas de la muestra declarada (8 «ok» y 12 «x» por campo amarillo, en 9 de los
 10 ejemplos; el 237 no tiene filas de ese tipo) se marcaron correctas; **0 errores**. Las marcas, fila por
 fila, están en `revision_humana.json`. Antes de marcar, Claude explicó cómo leer las pistas (verde, amarillo,
 gris, año, ya jugados) y resolvió como ejemplo tres filas del ejemplo 2394 (Amumu, Blitzcrank y Braum);
