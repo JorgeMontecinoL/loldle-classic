@@ -33,6 +33,12 @@ condiciones, y sólo son comparables entre sí (el D3 histórico midió 98 s/par
 
 - D3 → D4: 4 partidas ganadas (Morgana, Thresh, Ashe, Soraka), 0 perdidas; McNemar exacto
   p = 0,125 (n = 30): la mejora no es significativa con 30 secretos.
+- **Validación** (`valid_v1`, 15 secretos cuyas partidas no se diagnosticaron; mismo montaje):
+  D4 14/15 frente a D3 13/15. El D4 gana Shyvana, por un amarillo de subconjunto que el D3
+  descarta, y no pierde ninguna (McNemar p = 1,0). Incompatibles: 2/30 frente a 3/30. Llamadas
+  por partida: 36,0 frente a 42,9. Los dos pierden Corki: el Verificador común lo rechaza por
+  error y luego el Selector del D4 falla un amarillo de solapamiento parcial. Detalle en
+  `results/d4/RESULTADOS_valid_v1.md`.
 - Entre las 25 resueltas por ambos, el D4 usa 3,28 jugadas de media frente a 3,24; necesita
   más jugadas en LeBlanc, Elise, Kog'Maw y Ezreal, y menos en Xin Zhao, Dr. Mundo y Malzahar.
 - Fallos y degradaciones del D4, con su traza: `results/d4/FALLOS_D4.md` (Samira se detiene

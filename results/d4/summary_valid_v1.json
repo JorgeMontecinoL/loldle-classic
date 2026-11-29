@@ -1,0 +1,104 @@
+{
+ "run_id": "valid_v1",
+ "split": "valid",
+ "reproduced": {
+  "d3/full": {
+   "label": "d3/full",
+   "source": "results/d4/runs/valid_v1/valid_d3.json.gz",
+   "split": "valid",
+   "complete": true,
+   "games": 15,
+   "solved": 13,
+   "solve_rate": 0.8666666666666667,
+   "attempts": 45,
+   "mean_attempts_solved": 3.230769230769231,
+   "historical_violation_rate": 0.06666666666666667,
+   "strict_violation_rate": 0.1,
+   "eligible_attempts": 30,
+   "invalid_rate": 0.0,
+   "repeat_rate": 0.0,
+   "cfs_historical": 0.927904761904762,
+   "stopped_games": 2,
+   "zero_submission_games": 0,
+   "calls": 644,
+   "calls_per_game": 42.93333333333333,
+   "model_seconds": 1724.709,
+   "model_seconds_per_game": 114.98060666666667,
+   "completion_tokens": 81104,
+   "api_errors": 0,
+   "protocol_errors": 45,
+   "memory_turns_checked": 47,
+   "memory_pool_equivalence_rate": 1.0,
+   "revisions": 11,
+   "tool_calls": 0,
+   "failures": [
+    {
+     "target": "Corki",
+     "attempts": 1,
+     "stop": "call_limit",
+     "guesses": [
+      "Aatrox"
+     ]
+    },
+    {
+     "target": "Shyvana",
+     "attempts": 2,
+     "stop": "call_limit",
+     "guesses": [
+      "Aatrox",
+      "Diana"
+     ]
+    }
+   ]
+  },
+  "d4/full": {
+   "label": "d4/full",
+   "source": "results/d4/runs/valid_v1/valid_d4.json.gz",
+   "split": "valid",
+   "complete": true,
+   "games": 15,
+   "solved": 14,
+   "solve_rate": 0.9333333333333333,
+   "attempts": 45,
+   "mean_attempts_solved": 3.0714285714285716,
+   "historical_violation_rate": 0.03333333333333333,
+   "strict_violation_rate": 0.06666666666666667,
+   "eligible_attempts": 30,
+   "invalid_rate": 0.0,
+   "repeat_rate": 0.0,
+   "cfs_historical": 0.9630952380952382,
+   "stopped_games": 1,
+   "zero_submission_games": 0,
+   "calls": 540,
+   "calls_per_game": 36.0,
+   "model_seconds": 1617.792,
+   "model_seconds_per_game": 107.85282000000001,
+   "completion_tokens": 69719,
+   "api_errors": 0,
+   "protocol_errors": 0,
+   "memory_turns_checked": 46,
+   "memory_pool_equivalence_rate": 1.0,
+   "revisions": 10,
+   "tool_calls": 0,
+   "failures": [
+    {
+     "target": "Corki",
+     "attempts": 2,
+     "stop": "call_limit",
+     "guesses": [
+      "Aatrox",
+      "Viktor"
+     ]
+    }
+   ]
+  }
+ },
+ "comparisons": {
+  "D3 → D4 (reproducidos)": {
+   "paired_targets": 15,
+   "wins": 1,
+   "losses": 0,
+   "mcnemar_exact_p": 1
+  }
+ }
+}

@@ -58,3 +58,10 @@ Los 30 secretos de prueba ya se habían observado en el D1–D3 y sus trazas gui
 diagnóstico; los resultados de prueba no son una medida independiente de generalización.
 Para eso se reporta además `test_generado`: estados nuevos de los 30 secretos de prueba,
 generados con otra semilla y nunca entrenados.
+
+13. **Evaluación en validación** (29-11-2026). Para tener una medida de
+   partidas completas con secretos que no se diagnosticaron, D3 y D4 jugaron los 15 secretos
+   de validación en paralelo (`valid_v1`). El adaptador no se cambió. Resultado: D4 14/15
+   frente a D3 13/15. La única partida discordante es Shyvana (McNemar p = 1,0), y aparecen
+   dos errores que el ajuste no cubre: amarillos de solapamiento parcial (Corki) y descartes
+   por año. Detalle en `RESULTADOS_valid_v1.md`.

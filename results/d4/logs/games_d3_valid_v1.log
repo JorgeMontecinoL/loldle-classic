@@ -1,0 +1,18 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+[transformers] The tokenizer you are loading from '/Users/matias/.cache/huggingface/hub/models--mlx-community--Ministral-3-3B-Instruct-2512-4bit/snapshots/a962dcb09eee4169c890e544c9eb938f1113fdee' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+d3 1/15 Ambessa: solved=True attempts=2 calls=20 stop=None adapters={'memory:d3_paginas_cot3': 2, 'selector:d3_paginas_cot3': 14, 'verifier:d3_paginas_cot3': 4}
+d3 2/15 Amumu: solved=True attempts=3 calls=30 stop=None adapters={'memory:d3_paginas_cot3': 3, 'selector:d3_paginas_cot3': 21, 'verifier:d3_paginas_cot3': 6}
+d3 3/15 Corki: solved=False attempts=1 calls=70 stop=call_limit adapters={'memory:d3_paginas_cot3': 2, 'selector:d3_paginas_cot3': 14, 'verifier:d3_paginas_cot3': 54}
+d3 4/15 Evelynn: solved=True attempts=2 calls=20 stop=None adapters={'memory:d3_paginas_cot3': 2, 'selector:d3_paginas_cot3': 14, 'verifier:d3_paginas_cot3': 4}
+d3 5/15 Illaoi: solved=True attempts=4 calls=40 stop=None adapters={'memory:d3_paginas_cot3': 4, 'selector:d3_paginas_cot3': 28, 'verifier:d3_paginas_cot3': 8}
+d3 6/15 Karthus: solved=True attempts=3 calls=32 stop=None adapters={'memory:d3_paginas_cot3': 3, 'selector:d3_paginas_cot3': 21, 'verifier:d3_paginas_cot3': 8}
+d3 7/15 Kha'Zix: solved=True attempts=5 calls=86 stop=None adapters={'memory:d3_paginas_cot3': 6, 'selector:d3_paginas_cot3': 70, 'verifier:d3_paginas_cot3': 10}
+d3 8/15 Orianna: solved=True attempts=3 calls=30 stop=None adapters={'memory:d3_paginas_cot3': 3, 'selector:d3_paginas_cot3': 21, 'verifier:d3_paginas_cot3': 6}
+d3 9/15 Quinn: solved=True attempts=2 calls=20 stop=None adapters={'memory:d3_paginas_cot3': 2, 'selector:d3_paginas_cot3': 14, 'verifier:d3_paginas_cot3': 4}
+d3 10/15 Shen: solved=True attempts=3 calls=32 stop=None adapters={'memory:d3_paginas_cot3': 3, 'selector:d3_paginas_cot3': 21, 'verifier:d3_paginas_cot3': 8}
+d3 11/15 Shyvana: solved=False attempts=2 calls=82 stop=call_limit adapters={'memory:d3_paginas_cot3': 5, 'selector:d3_paginas_cot3': 71, 'verifier:d3_paginas_cot3': 6}
+d3 12/15 Twisted Fate: solved=True attempts=5 calls=59 stop=None adapters={'memory:d3_paginas_cot3': 5, 'selector:d3_paginas_cot3': 42, 'verifier:d3_paginas_cot3': 12}
+d3 13/15 Vayne: solved=True attempts=4 calls=40 stop=None adapters={'memory:d3_paginas_cot3': 4, 'selector:d3_paginas_cot3': 28, 'verifier:d3_paginas_cot3': 8}
+d3 14/15 Yunara: solved=True attempts=4 calls=40 stop=None adapters={'memory:d3_paginas_cot3': 4, 'selector:d3_paginas_cot3': 28, 'verifier:d3_paginas_cot3': 8}
+d3 15/15 Zaahen: solved=True attempts=2 calls=43 stop=None adapters={'memory:d3_paginas_cot3': 2, 'selector:d3_paginas_cot3': 35, 'verifier:d3_paginas_cot3': 6}
+/Users/matias/Códigos/GenAI/ENTREGABLE1/results/d4/runs/valid_v1/valid_d3.json.gz

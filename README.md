@@ -9,6 +9,9 @@ amarillas de un valor). Memoria y Verificador siguen con el adaptador del D3. En
 secretos de prueba, reproducidos en este repositorio: **D4 29/30** frente a D3 25/30, D2 14/30
 y D1 2/30 (control por reglas 30/30); intentos incompatibles 12,7 % frente a 15,4 %;
 36,6 frente a 45,5 llamadas por partida. McNemar D3 → D4: 4 a 0, p = 0,125.
+En los 15 secretos de validación, cuyas partidas no se diagnosticaron, el D4 sigue
+arriba por menos: **D4 14/15** frente a D3 13/15 (1 a 0, p = 1,0), con 36,0 frente a 42,9 llamadas
+([results/d4/RESULTADOS_valid_v1.md](results/d4/RESULTADOS_valid_v1.md)).
 
 - Adaptador: <https://huggingface.co/MatiasCaamano/loldle-d4-selector-lora> (verificado:
   `results/d4/hf_verify.json`).
@@ -18,7 +21,7 @@ y D1 2/30 (control por reglas 30/30); intentos incompatibles 12,7 % frente a 15,
 - Prompt de cada agente: [agents_d4/prompts/](agents_d4/prompts/) (`memoria.txt`, `selector.txt`, `verificador.txt`).
   La carpeta trae además `selector_amarillo.txt`, el ejemplo resuelto de amarillos de la prueba de prompting
   previa al ajuste (`scripts/d4_prompt_test.sh`); el D4 no lo usa.
-- Trazas: `results/d4/runs/test_v1/`.
+- Trazas: `results/d4/runs/test_v1/` (prueba) y `results/d4/runs/valid_v1/` (validación).
 
 ```bash
 scripts/demo_d4.sh                    # demo: http://127.0.0.1:8767 (requiere .venv-ft, ver agents_d4/README.md)
