@@ -204,6 +204,8 @@ disponible» (falta adaptador o servidor). Cada partida en vivo se guarda en
 - `agents_d4/runtime.py`: cliente que asigna el adaptador por rol; sistemas `d3`, `d4`, `d4_selector_base`.
 - `agents_d4/prompts/{memoria,selector,verificador}.txt`: prompt de sistema exacto de cada
   agente (`python -m agents_d4.export_prompts --check` verifica que coinciden con lo que se envía).
+- `agents_d4/prompts/selector_amarillo.txt`: ejemplo resuelto de amarillos sólo para la prueba de prompting
+  (`scripts/d4_prompt_test.sh`); no forma parte del sistema D4.
 - `agents_d4/selector_metrics.py`, `eval_selector.py`: métricas del Selector aislado.
 - `agents_d4/evaluate.py`, `analyze.py`: partidas completas y tablas.
 - `results/d4/selector_sets/`: entradas del Selector (trazas reales del D3 y generadas por secreto).

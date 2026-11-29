@@ -16,6 +16,8 @@ y D1 2/30 (control por reglas 30/30); intentos incompatibles 12,7 % frente a 15,
 - Fallos y degradaciones del D4: [results/d4/FALLOS_D4.md](results/d4/FALLOS_D4.md).
 - Decisiones de desarrollo, en orden: [results/d4/BITACORA.md](results/d4/BITACORA.md).
 - Prompt de cada agente: [agents_d4/prompts/](agents_d4/prompts/) (`memoria.txt`, `selector.txt`, `verificador.txt`).
+  La carpeta trae además `selector_amarillo.txt`, el ejemplo resuelto de amarillos de la prueba de prompting
+  previa al ajuste (`scripts/d4_prompt_test.sh`); el D4 no lo usa.
 - Trazas: `results/d4/runs/test_v1/`.
 
 ```bash
@@ -26,7 +28,7 @@ scripts/demo_d4.sh                    # demo: http://127.0.0.1:8767 (requiere .v
 
 **[Ver el video (2:08, sin audio)](docs/d4/videoD4.mp4)** · archivo en el repositorio: [`docs/d4/videoD4.mp4`](docs/d4/videoD4.mp4).
 
-Grabado de la interfaz real (`scripts/demo_d4.sh`, con el diseño actual) el 24-11-2026, en una sola toma: el Selector base, el del D3 y el del D4 con la misma
+Grabado de la interfaz real (`scripts/demo_d4.sh`, con el diseño actual) el 25-11-2026, en una sola toma: el Selector base, el del D3 y el del D4 con la misma
 entrada del D3 (Ashe); Thresh en vivo, D3 contra D4 (D3 se detiene por límite de llamadas, D4 acierta en 3 intentos);
 la traza guardada de Samira (falla de Memoria que el D4 no corrige) y la tabla de resultados. Los tramos largos van
 acelerados (×4 Selector, ×6 D3, ×3 D4, ×2 traza de Samira) y así lo indica el rótulo en pantalla. Guion: [results/d4/VIDEO.md](results/d4/VIDEO.md).
