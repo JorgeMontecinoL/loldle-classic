@@ -43,7 +43,7 @@ en la tabla de abajo.
 
 | Revisor | Fecha | Ejemplos | Filas revisadas | Errores |
 |---|---|---:|---:|---:|
-| Matías | 2026-11-28 | 10 | 20 | 0 |
+| Matías Caamaño | 2026-11-28 | 10 | 20 | 0 |
 
 Resultado: las 20 etiquetas de la muestra declarada (7 «ok» y 13 «x» por campo amarillo, en 9 de los
 10 ejemplos; el 237 no tiene filas de ese tipo) se marcaron correctas; **0 errores**. Las marcas, fila por
