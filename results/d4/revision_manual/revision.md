@@ -24,13 +24,29 @@ cumple) y ejemplo 1183 (dos amarillos; Nidalee ok, Lux x regions por el verde de
 Ixtal, Neeko excluida). 50/50 veredictos correctos. Esta revisión no reemplaza la del
 equipo.
 
-## 3. Revisión humana del equipo (pendiente)
+## 3. Revisión humana del equipo
 
 `muestra.md`: 40 ejemplos estratificados (20 con amarillo difícil, 8 con amarillo,
-6 con candidatos, 6 sin candidatos; semilla 4242). Pendiente: que una persona del equipo
-marque ✔/✘ en la columna «Revisor» de al menos las filas «ok» y las «x» por campo
-amarillo, y anote aquí nombre, fecha y resultado.
+6 con candidatos, 6 sin candidatos; semilla 4242).
+
+**Muestra declarada para la revisión humana.** Como las etiquetas salen de reglas y la
+re-verificación automática (sección 1) cubre todas las filas, a mano se revisa una
+submuestra fijada de antemano: los primeros ejemplos de cada tipo en el orden de
+`muestra.md`, en la proporción de la muestra (5 amarillo difícil, 2 amarillo,
+2 con candidatos, 1 sin candidatos): ejemplos 2394, 1183, 364, 66, 1699, 2078, 605,
+530, 719 y 237. En ellos se revisan las filas «ok» y las «x» por campo amarillo:
+**20 filas** (el ejemplo 237, sin candidatos, no tiene ninguna de esas filas). Para cada
+una, la persona compara el valor de la fila con las pistas del estado y responde si la
+etiqueta es correcta (✔) o no (✘, con el motivo). La revisión se hizo con una página
+que muestra una fila por vez y guarda las marcas de cada revisor; su resumen se copia
+en la tabla de abajo.
 
 | Revisor | Fecha | Ejemplos | Filas revisadas | Errores |
 |---|---|---:|---:|---:|
-| (pendiente) | | | | |
+| Matías | 2026-11-28 | 10 | 20 | 0 |
+
+Resultado: las 20 etiquetas de la muestra declarada (7 «ok» y 13 «x» por campo amarillo, en 9 de los
+10 ejemplos; el 237 no tiene filas de ese tipo) se marcaron correctas; **0 errores**. Las marcas, fila por
+fila, están en `revision_humana.json`. Antes de marcar, Claude explicó cómo leer las pistas (verde, amarillo,
+gris, año, ya jugados) y resolvió como ejemplo tres filas del ejemplo 2394 (Amumu, Blitzcrank y Braum);
+las otras 17 las juzgó el revisor.

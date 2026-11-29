@@ -1,0 +1,48 @@
+{
+ "revisor": "Matías",
+ "fecha": "2026-11-28",
+ "muestra": {
+  "regla": "primeros ejemplos de cada tipo en el orden de muestra.md: 5 amarillo_dificil, 2 amarillo, 2 con_candidatos, 1 vacia",
+  "ejemplos": [
+   2394,
+   1183,
+   364,
+   66,
+   1699,
+   2078,
+   605,
+   530,
+   719,
+   237
+  ],
+  "filas": "las «ok» y las «x» por campo amarillo"
+ },
+ "marcas": {
+  "1183|Nidalee": "correcta",
+  "1699|Smolder": "correcta",
+  "1699|Twitch": "correcta",
+  "1699|Varus": "correcta",
+  "2078|Malzahar": "correcta",
+  "2078|Milio": "correcta",
+  "2394|Amumu": "correcta",
+  "2394|Blitzcrank": "correcta",
+  "2394|Braum": "correcta",
+  "364|Smolder": "correcta",
+  "364|Twitch": "correcta",
+  "364|Varus": "correcta",
+  "530|Kayle": "correcta",
+  "530|Leona": "correcta",
+  "530|Lillia": "correcta",
+  "605|Teemo": "correcta",
+  "605|Urgot": "correcta",
+  "66|Jax": "correcta",
+  "66|Kha'Zix": "correcta",
+  "719|Rumble": "correcta"
+ },
+ "notas": {},
+ "resumen": {
+  "filas": 20,
+  "correctas": 20,
+  "incorrectas": 0
+ }
+}

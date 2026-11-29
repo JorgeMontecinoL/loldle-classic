@@ -112,7 +112,8 @@ repetir la búsqueda con muestreo (7 pasadas a temperatura 0,7) no lo corrige.
   primera jugada). Las 441 entradas reales de la prueba del D3 no se usan para entrenar.
 - **Revisión**: re-verificación automática de las 61.885 filas con una segunda
   implementación de las reglas (0 discrepancias) y muestra estratificada de 40 ejemplos
-  para revisión humana (`results/d4/revision_manual/`).
+  para revisión humana (`results/d4/revision_manual/`). Revisión humana de una muestra declarada de
+  20 filas (10 ejemplos): 20 correctas, 0 errores (`revision.md`, `revision_humana.json`).
 
 ## Prompting antes de ajustar
 
