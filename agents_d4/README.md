@@ -119,7 +119,8 @@ repetir la búsqueda con muestreo (7 pasadas a temperatura 0,7) no lo corrige.
 - **Revisión**: re-verificación automática de las 61.885 filas con una segunda
   implementación de las reglas (0 discrepancias) y muestra estratificada de 40 ejemplos
   para revisión humana (`results/d4/revision_manual/`). Revisión humana de una muestra declarada de
-  20 filas (10 ejemplos): 20 correctas, 0 errores (`revision.md`, `revision_humana.json`).
+  20 filas (10 ejemplos) y de una ampliación de 50 filas sorteadas (semilla 4243): 70 correctas,
+  0 errores (`revision.md`, `revision_humana.json`).
 
 ## Prompting antes de ajustar
 

@@ -44,9 +44,22 @@ en la tabla de abajo.
 | Revisor | Fecha | Ejemplos | Filas revisadas | Errores |
 |---|---|---:|---:|---:|
 | Matías Caamaño | 2026-11-28 | 10 | 20 | 0 |
+| Matías Caamaño (ampliación) | 2026-11-30 | 22 | 50 | 0 |
 
 Resultado: las 20 etiquetas de la muestra declarada (8 «ok» y 12 «x» por campo amarillo, en 9 de los
 10 ejemplos; el 237 no tiene filas de ese tipo) se marcaron correctas; **0 errores**. Las marcas, fila por
 fila, están en `revision_humana.json`. Antes de marcar, Claude explicó cómo leer las pistas (verde, amarillo,
 gris, año, ya jugados) y resolvió como ejemplo tres filas del ejemplo 2394 (Amumu, Blitzcrank y Braum);
 las otras 17 las juzgó el revisor.
+
+**Ampliación (50 filas más).** Después de la primera muestra se revisaron 50 filas más. Se
+sortearon con una regla fijada antes de verlas: `random.Random(4243).sample` sobre las 101 filas
+«ok» y «x» por campo amarillo de los 30 ejemplos de `muestra.md` que no estaban en la primera
+muestra. Quedaron 22 «ok» y 28 «x» por campo amarillo, en 22 ejemplos. Se revisaron con la
+misma página, en el orden de `muestra.md`. Resultado: las 50 se marcaron correctas, **0 errores**.
+Las filas sorteadas, las marcas y la regla están en `revision_humana.json` (clave `ampliacion`).
+
+**En total:** 70 filas revisadas por una persona (30 «ok» y 40 «x» por campo amarillo, en 31
+ejemplos), con 0 errores. Con 0 errores en 70 filas, la cota superior al 95 % de la tasa de error
+de las etiquetas es de alrededor de 4 % (regla del 3/n). Esto vale para filas de este tipo; la
+re-verificación automática de la sección 1 cubre todas las filas.
